@@ -26,5 +26,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 深读 Vol.2（2026.11.17-11.24）</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>欢迎收听AI深读，每周一期，深度解读AI领域的重要进展。本期覆盖2026年11月17日到11月24日这一周。本期大约十三分钟，我们讲四件事：黎曼猜想被一个AI协作证明并通过机器验证、一篇打破教科书算法极限的论文、两起AI供应链?</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-weekly-audio-2026/master/episodes/2026-11-24.mp3" length="2862432" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-weekly-audio-2026/master/episodes/2026-11-24.mp3</guid>
+    <pubDate>Tue, 24 Nov 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>07:57</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
